@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Our Nearest Helpers makes useful nearby skills and services easier to discover across languages and communities."
+    />
+    <meta name="theme-color" content="#050817" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>Our Nearest Helpers</title>
+
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <script defer src="assets/js/config.js"></script>
+    <script defer src="assets/js/categories.js"></script>
+    <script defer src="assets/js/app.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="page-noise" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Our Nearest Helpers home">
+          <span class="brand-mark" aria-hidden="true">ONH</span>
+          <span class="brand-copy">
+            <strong>OUR NEAREST</strong>
+            <small>HELPERS</small>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#how">How it works</a>
+          <a href="#helpers">Helpers</a>
+          <a href="#online-help">Online help</a>
+          <a href="#vision">Our vision</a>
+        </div>
+
+        <button class="nav-cta" type="button" data-open-location>
+          Find help <span aria-hidden="true">↗</span>
+        </button>
+
+        <button
+          class="menu-button"
+          id="menu-button"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-menu shell" id="mobile-menu" hidden>
+        <a href="#how">How it works</a>
+        <a href="#helpers">Helpers</a>
+        <a href="#online-help">Online help</a>
+        <a href="#vision">Our vision</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">
+            <span></span>A HUMAN HELP NETWORK FOR EVERYWHERE
+          </p>
+
+          <h1 id="hero-title">
+            The right help.
+            <em>Closer than you think.</em>
+          </h1>
+
+          <p class="hero-text">
+            From the busiest city to the smallest town, discover the people whose
+            skills keep everyday life moving.
+          </p>
+
+          <div class="hero-actions">
+            <button class="primary-btn" type="button" data-open-location>
+              Find nearby help <span aria-hidden="true">⌖</span>
+            </button>
+
+            <a class="text-btn" href="#how">
+              See how it works <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="trust-row" aria-label="Platform principles">
+            <span><i></i>Location by permission</span>
+            <span>Worldwide-ready</span>
+            <span>English always available</span>
+          </div>
+        </div>
+
+        <div
+          class="network-visual reveal"
+          aria-label="Global helper network visual"
+        >
+          <div
+            class="visual-glow visual-glow-one"
+            aria-hidden="true"
+          ></div>
+
+          <div
+            class="visual-glow visual-glow-two"
+            aria-hidden="true"
+          ></div>
+
+          <div class="coverage-console">
+            <div class="console-bar">
+              <span>GLOBAL SERVICE NETWORK</span>
+              <b><i></i> LIVE FRAMEWORK</b>
+            </div>
+
+            <div class="coordinate-field" aria-hidden="true">
+              <div class="radar-sweep"></div>
+              <div class="crosshair"><span></span></div>
+
+              <div class="data-point point-1">
+                <i></i><span>DOCTOR</span>
+              </div>
+
+              <div class="data-point point-2">
+                <i></i><span>PLUMBER</span>
+              </div>
+
+              <div class="data-point point-3">
+                <i></i><span>TEACHER</span>
+              </div>
+
+              <div class="data-point point-4">
+                <i></i><span>DRIVER</span>
+              </div>
+
+              <div class="data-point point-5">
+                <i></i><span>GROCER</span>
+              </div>
+
+              <div class="data-point point-6">
+                <i></i><span>ELECTRICIAN</span>
+              </div>
+            </div>
+
+            <div class="console-footer">
+              <span>LOCATION-CENTRED</span>
+              <span>PRIVACY-FIRST</span>
+              <span>MULTILINGUAL</span>
+            </div>
+          </div>
+
+          <div class="floating-signal signal-a" aria-hidden="true">
+            <span>◎</span>
+            <div>
+              <small>SEARCH RADIUS</small>
+              <b>SMART EXPANSION</b>
+            </div>
+          </div>
+
+          <div class="floating-signal signal-b" aria-hidden="true">
+            <span>文</span>
+            <div>
+              <small>LANGUAGE</small>
+              <b>LOCAL + ENGLISH</b>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps-strip" id="how" aria-labelledby="how-title">
+        <div class="visually-hidden" id="how-title">How it works</div>
+
+        <div class="steps-grid shell">
+          <article class="reveal">
+            <span>01</span>
+            <div>
+              <h2>Share location</h2>
+              <p>Only when you choose to.</p>
+            </div>
+          </article>
+
+          <article class="reveal">
+            <span>02</span>
+            <div>
+              <h2>Tell us the need</h2>
+              <p>Search a skill or describe a problem.</p>
+            </div>
+          </article>
+
+          <article class="reveal">
+            <span>03</span>
+            <div>
+              <h2>Meet nearby help</h2>
+              <p>See relevant services around you.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="finder shell" id="finder" aria-labelledby="finder-title">
+        <div class="finder-copy reveal">
+          <p class="eyebrow">
+            <span></span>YOUR SEARCH STARTS HERE
+          </p>
+
+          <h2 id="finder-title">What kind of help do you need?</h2>
+
+          <p>
+            Choose a category, search a profession, and select your location.
+            The live map connection will use these same controls in the next stage.
+          </p>
+        </div>
+
+        <div class="finder-panel reveal">
+          <div class="finder-status">
+            <span>DISCOVERY CONSOLE</span>
+            <b>
+              <i></i>
+              <span id="location-status">LOCATION NOT SET</span>
+            </b>
+          </div>
+
+          <label class="finder-search" for="main-search">
+            <span aria-hidden="true">⌕</span>
+
+            <input
+              id="main-search"
+              type="search"
+              autocomplete="off"
+              placeholder="Search plumber, doctor, teacher..."
+            />
+          </label>
+
+          <div class="finder-actions">
+            <button
+              class="primary-btn compact-btn"
+              type="button"
+              data-open-location
+            >
+              Choose location <span aria-hidden="true">⌖</span>
+            </button>
+
+            <a class="secondary-btn" href="#helpers">
+              Browse all helpers
+            </a>
+          </div>
+
+          <p class="location-summary" id="location-summary">
+            Your exact location is never stored by this Day 1 foundation.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="helpers-section shell"
+        id="helpers"
+        aria-labelledby="helpers-title"
+      >
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">
+              <span></span>EVERYDAY SKILLS. EXTRAORDINARY VALUE.
+            </p>
+
+            <h2 id="helpers-title">
+              One place for the people
+              <br />who make life work.
+            </h2>
+          </div>
+
+          <label class="search-box" for="helper-search">
+            <span aria-hidden="true">⌕</span>
+
+            <input
+              id="helper-search"
+              type="search"
+              autocomplete="off"
+              placeholder="Search a helper"
+            />
+          </label>
+        </div>
+
+        <div
+          class="filter-row reveal"
+          id="filter-row"
+          aria-label="Helper category filters"
+        ></div>
+
+        <div
+          class="category-grid"
+          id="category-grid"
+          aria-live="polite"
+        ></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>No helper matched yet</h3>
+          <p>Try a different profession or category name.</p>
+        </div>
+      </section>
+
+      <section
+        class="online-section shell"
+        id="online-help"
+        aria-labelledby="online-title"
+      >
+        <div class="online-intro reveal">
+          <p class="eyebrow">
+            <span></span>HELP WITHOUT DISTANCE
+          </p>
+
+          <h2 id="online-title">
+            Online professionals,
+            <br />available beyond borders.
+          </h2>
+
+          <p>
+            Some skills do not need to be nearby. Connect with digital, creative,
+            educational, and advisory professionals from anywhere.
+          </p>
+        </div>
+
+        <article class="founder-card reveal">
+          <div class="founder-badge">
+            FEATURED FOUNDING PROFILE
+          </div>
+
+          <div class="founder-main">
+            <div class="founder-monogram" aria-hidden="true">VV</div>
+
+            <div>
+              <p>WEBSITE DESIGNER</p>
+              <h3>Vanshika Vaishnav</h3>
+              <span>Creator of Our Nearest Helpers</span>
+            </div>
+          </div>
+
+          <div class="founder-tags">
+            <span>Responsive websites</span>
+            <span>AI-assisted design</span>
+            <span>Digital experiences</span>
+          </div>
+
+          <button
+            class="profile-button"
+            type="button"
+            data-profile-demo
+          >
+            View profile <span aria-hidden="true">↗</span>
+          </button>
+        </article>
+      </section>
+
+      <section
+        class="vision shell reveal"
+        id="vision"
+        aria-labelledby="vision-title"
+      >
+        <div>
+          <p class="eyebrow">
+            <span></span>BUILT WITH PURPOSE
+          </p>
+
+          <h2 id="vision-title">
+            A global map of
+            <br /><em>human capability.</em>
+          </h2>
+        </div>
+
+        <p>
+          Our Nearest Helpers is designed to make trusted everyday skills easier
+          to discover—across languages, borders, and communities—without losing
+          the human connection at the centre of every service.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <a class="brand brand-compact" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">ONH</span>
+
+        <span class="brand-copy">
+          <strong>OUR NEAREST</strong>
+          <small>HELPERS</small>
+        </span>
+      </a>
+
+      <p>
+        CONCEPT, DESIGN &amp; DIRECTION BY
+        <strong>VANSHIKA VAISHNAV</strong>
+      </p>
+
+      <span>FOUNDATION EDITION · 2026</span>
+    </footer>
+
+    <div class="modal-backdrop" id="location-modal" hidden>
+      <section
+        class="location-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="location-modal-title"
+        aria-describedby="location-modal-copy"
+      >
+        <button
+          class="modal-close"
+          id="modal-close"
+          type="button"
+          aria-label="Close location window"
+        >
+          ×
+        </button>
+
+        <div class="modal-icon" aria-hidden="true">⌖</div>
+
+        <p class="eyebrow">
+          <span></span>PRIVACY-FIRST LOCATION
+        </p>
+
+        <h2 id="location-modal-title">
+          Where should we search?
+        </h2>
+
+        <p id="location-modal-copy">
+          Use your current position with permission, or enter any city, town, or
+          postal code manually. English remains available everywhere.
+        </p>
+
+        <button
+          class="location-button"
+          id="use-location"
+          type="button"
+        >
+          <span aria-hidden="true">◎</span>
+
+          <span>
+            <strong>Use my current location</strong>
+            <small>Your browser will ask first</small>
+          </span>
+
+          <i aria-hidden="true">→</i>
+        </button>
+
+        <div class="modal-divider">
+          <span>OR SEARCH MANUALLY</span>
+        </div>
+
+        <form
+          class="manual-location-form"
+          id="manual-location-form"
+        >
+          <label
+            class="visually-hidden"
+            for="manual-location"
+          >
+            City, town, or postal code
+          </label>
+
+          <input
+            id="manual-location"
+            name="location"
+            type="text"
+            autocomplete="address-level2"
+            placeholder="City, town, or postal code"
+            required
+          />
+
+          <button type="submit">Continue</button>
+        </form>
+
+        <p
+          class="modal-message"
+          id="modal-message"
+          aria-live="polite"
+        >
+          No account required. Your location is not stored.
+        </p>
+      </section>
+    </div>
+
+    <div
+      class="toast"
+      id="toast"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
+
+    <noscript>
+      <div class="noscript-message">
+        Please enable JavaScript to search helper categories and use location controls.
+      </div>
+    </noscript>
+  </body>
+  </html>
